@@ -391,7 +391,7 @@ main {
 .inner {
   display: flex;
   gap: 4rem;
-  animation: move 20s linear 1s infinite normal both;
+  animation: move 15s linear 1s infinite normal both;
 }
 @keyframes move {
   from {
